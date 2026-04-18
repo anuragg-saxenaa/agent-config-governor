@@ -1,0 +1,25 @@
+{
+  "name": "agent-config-governor",
+  "version": "0.1.0",
+  "description": "Team config governance for AI coding agents. Agent config is the new .editorconfig.",
+  "main": "dist/cli.js",
+  "type": "module",
+  "bin": {
+    "agent-config-governor": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublish": "npm run build"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "zod": "^3.23.8",
+    "yaml": "^2.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.4.0"
+  },
+  "license": "MIT",
+  "keywords": ["ai", "agent", "config", "governance", "claude-code", "cursor", "codex"]
+}
